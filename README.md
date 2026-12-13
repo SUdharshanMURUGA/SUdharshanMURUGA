@@ -160,7 +160,7 @@ Inventory management application with CRUD operations, real-time updates, and re
 | ------- | ------ | ------------ |
 | 🌦️ [Skyline Ledger](https://sudharshanmuruga.github.io/Skyline-Ledger-weather/) | 🟢 Live | ETL · Data Validation · Data Quality · REST API |
 | 📊 [E-Commerce Analytics Dashboard](https://ecommerce-analytics-dashboard-site.vercel.app/) | 🟢 Live | SQL · PostgreSQL · Python ETL · Data Modeling · HTML · CSS · JavaScript |
-| 🏢 [Data Warehouse Project](https://ecommerce-data-warehouse.vercel.app/?utm_source=chatgpt.com) | 🟢 Live |  SQL · PostgreSQL · Neon · Next.js · Vercel · Data Warehousing |
+| 🏢 [Data Warehouse Project](https://ecommerce-data-warehouse.vercel.app/) | 🟢 Live |  SQL · PostgreSQL · Neon · Next.js · Vercel · Data Warehousing |
 | ⚡ PySpark Data Processing | 🕒 Coming Soon | PySpark, Distributed Processing |
 | 🔁 Airflow Pipeline Project | 🕒 Coming Soon | Apache Airflow, Orchestration |
 | ☁️ Cloud Data Engineering Project | 🕒 Coming Soon | AWS, Cloud Data Platforms |
